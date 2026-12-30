@@ -103,8 +103,8 @@ gunicorn config.wsgi:application
 
 ## Live Website
 
-To be updated after deployment.
+https://highhxanime.onrender.com
 
-## Project Status
+## GitHub Repository
 
-Currently in the initial development stage. The software requirements and database design are being prepared before implementing the features.
+https://github.com/manish08k/highhxanime
